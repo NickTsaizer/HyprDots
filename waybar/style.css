@@ -1,0 +1,56 @@
+* {
+    font-family: 'FiraCode Nerd Font Propo';
+    font-size: 20;
+    font-weight: 900;
+    padding: 0px;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+    border: none;
+    border-radius: 0px;
+    min-height: 0px;
+    margin: 0px;
+    /* font-feature-settings: "liga" on; */
+}
+
+/* The whole bar */
+window#waybar,
+#waybar {
+    color: #F5E4B8;
+    transition-property: color, background-color, border-color, box-shadow;
+    transition-duration: 0.5s;
+    border-radius: 0px;
+    background-color: rgba(40,40,40, 0.85);
+    border: 1px solid #4D4D4D;
+    margin: 5px;
+}
+
+window#waybar:hover,
+#waybar:hover {
+    background-color: rgba(60,60,60, 0.95);
+    border-color: #F5E4B8;
+    box-shadow: 0 0 12px rgba(245, 228, 184, 0.35);
+}
+
+#custom-power {
+    margin: 10px;
+}
+
+#clock {
+    margin: 10px;
+}
+
+#workspaces button {
+    color: rgb(77,77,77);
+}
+
+#workspaces button.active {
+    color: rgba(245,228,184, 0.85);
+}
+
+#waybar button.hover {
+    border: 1px solid #F5E4B8;
+}
+
+#network {
+    margin: 10px;
+}

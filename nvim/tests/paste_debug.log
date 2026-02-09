@@ -1,0 +1,4 @@
+Case '^alpha beta$' -> INSERT alpha beta
+Case '^gamma$' -> gammaTAIL
+Case '^left right$' -> left MID right
+Case '^anchor line$' -> multi line 1

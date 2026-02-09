@@ -1,0 +1,13 @@
+.cache/
+.local/
+.xdg/
+.local_cache/
+.local_data/
+.local_state/
+.state/
+
+# Neovim swap/backup files
+*.swp
+*.swo
+*.swn
+*.tmp

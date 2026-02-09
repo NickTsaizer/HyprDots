@@ -1,0 +1,12 @@
+[submodule "external/Jails"]
+	path = external/Jails
+	url = https://github.com/SogoCZE/Jails.git
+[submodule "external/tree-sitter-jai"]
+	path = external/tree-sitter-jai
+	url = https://github.com/constantitus/tree-sitter-jai
+[submodule "external/EOJE"]
+	path = external/EOJE
+	url = https://github.com/Jai-Community/Encyclopedia-of-Jai-Examples.wiki.git
+[submodule "external/slang-server"]
+	path = external/slang-server
+	url = https://github.com/hudson-trading/slang-server.git

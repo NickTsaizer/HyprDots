@@ -1,0 +1,14 @@
+INSERT alpha beta
+INSERT alpha beta
+
+gammaTAIL
+gammaTAIL
+
+left MID right
+left MID right
+
+multi line 1
+multi line 2
+anchor line
+multi line 1
+
